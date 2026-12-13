@@ -1,0 +1,8 @@
+ALTER TABLE complaints
+  MODIFY COLUMN trace_or_batch VARCHAR(78) NOT NULL;
+
+ALTER TABLE alerts
+  MODIFY COLUMN ref VARCHAR(78) NOT NULL;
+
+ALTER TABLE trace_queries
+  MODIFY COLUMN query_code VARCHAR(78) NOT NULL;

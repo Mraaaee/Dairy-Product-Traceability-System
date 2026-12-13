@@ -1,0 +1,113 @@
+info|2026-02-05 20:49:47.379747|[SDK][WS][SERVICE],[NEWOBJ][WsService]=000001FADD6C37D0
+info|2026-02-05 20:49:47.379747|[RPCWS][SERVICE]init the local protocol,minVersion=1,maxVersion=1,module=2
+info|2026-02-05 20:49:47.379747|[startThread]start the timer thread
+info|2026-02-05 20:49:47.379747|[startThread]the timer thread start,threadName=timerFactory
+info|2026-02-05 20:49:47.382316|[DEFAULT][WS][INITIALIZER][initWsService]start websocket service as client,connected endpoints size=1
+info|2026-02-05 20:49:47.382316|[DEFAULT][WS][INITIALIZER][initWsService]initializer for websocket service,listenIP=,listenPort=0,disableSsl=false,server=false,client=true,threadPoolSize=8,maxMsgSize=33554432,msgTimeOut=-1,connected peers=1
+info|2026-02-05 20:49:47.382316|[buildJsonRpc]build json rpc,sendRequestToHighestBlockNode=true
+info|2026-02-05 20:49:47.382316|[bcos_sdk_create][NEWOBJ],sdk=000001FADEF53FE0,version=FISCO BCOS C SDK Version : 3.3.0
+Build Time         : 20230418 08:07:53
+Build Type         : Windows/unknown/Release
+Git Branch         : HEAD
+Git Commit         : f7ddf4fdd45839c0c037258d14e441a826b97581
+,peers_count=1,disable_ssl=0,message_timeout_ms=-1,reconnect_period_ms=20000,heartbeat_period_ms=20000,send_rpc_request_to_highest_block_node=1
+info|2026-02-05 20:49:47.387404|[DEFAULT][WS][CONNECTOR][connectToWsServer]async_connect success,endpoint=192.168.220.130:20200
+info|2026-02-05 20:49:47.387404|[DEFAULT][WS][STREAM],[NEWOBJ][WsStream]=000001FADE9D5240
+info|2026-02-05 20:49:47.388930|[DEFAULT][BOOSTSSL][NODEINFO][NEW]SSLContext pubHex: 3082010a0282010100b13ceda83ae2ae870321db74d643a99f32c452966f4ec4ff84f8860156830f950a3e953e0ef40eb0dddc9014008d4d719f89ab918a2b103e644233b6765c52a0d79632daea4207325e029cbbd73639f74a00702f304b5546fc1ca23cdcb7469976f332f466cc6df8c8a8707cc6f8f8a0a4d92a7f6a5393e4fdc9a7ded5dd1f9ec7fb65cf1ac88d515644b291dd6c115a02ddecce238c008bae77bb4de8996dafe4517d525849255a6c31b1a6d7a3c23b09ff9f6ade05f79f6bcee502b116cc8a3292a467572d3a9c06dfd74b9df52b55cf92fb92762ccc4714b82cc80cd0a98cde6e04b899d07cf8272c3e65ca3271250b77faa14be97d219f5be8d530e867af0203010001
+warning|2026-02-05 20:49:47.388930|[DEFAULT][BOOSTSSL][NODEINFO]Get ca basic failed
+info|2026-02-05 20:49:47.388930|[DEFAULT][BOOSTSSL][NODEINFO][NEW]SSLContext pubHex: 3082010a0282010100cefb1f17add307c53cb9eeb5432ffc1aedc2835137789397804f85499df4ff5b783f7e76109be1b38031b39968c76501c7e66d1fb1d343a0e6b26354df6809091c8e9f3f993a6036e065fcb2b87ffda39d330b813717cfab2791feba9b70bdaca684cc974b70d09e09d9a0a1fef3e2d1880c406e44cd71a366c8f30852b49626bc1725bf2bbd56d76024d3e2f62f86f5907bf280b24261e25f2f8370d72df42fbb3c1a1e5461bbb009530f04f2cc5db3f900b3540aec540acca14b596bdd4d87b1cb24236a0dbe2aa314e316a328a82984077867a43de8704716d9325eed27ff66559f0fe8e4f255ac5383b6d52d129ecc5d92c85e6c2e89013b0e988c3868f90203010001
+info|2026-02-05 20:49:47.396655|[DEFAULT][WS][CONNECTOR][connectToWsServer]ssl async_handshake success,host=192.168.220.130,port=20200
+info|2026-02-05 20:49:47.398183|[DEFAULT][WS][CONNECTOR][connectToWsServer]websocket handshake successfully,host=192.168.220.130,port=20200
+info|2026-02-05 20:49:47.398183|[SDK][WS][SESSION],[NEWOBJ][WSSESSION]=000001FADE3A9250
+info|2026-02-05 20:49:47.398183|[SDK][WS][SERVICE][newSession]start the session,endPoint=192.168.220.130:20200
+info|2026-02-05 20:49:47.398183|[SDK][WS][SERVICE][addSession]map the session,endPoint=192.168.220.130:20200,result=true
+info|2026-02-05 20:49:47.398183|[SDK][WS][SERVICE][onConnect],endpoint=192.168.220.130:20200,refCount=6
+info|2026-02-05 20:49:47.398183|[RPCWS][SERVICE][startHandshake],endpoint=192.168.220.130:20200
+info|2026-02-05 20:49:47.398183|[SDK][WS][SERVICE][start]start websocket service successfully,model=1,max msg size=33554432
+info|2026-02-05 20:49:47.398183|[SDK][WS][SESSION][startAsClient]websocket handshake successfully,endPoint=192.168.220.130:20200,session=000001FADE3A9250
+info|2026-02-05 20:49:47.398696|[RPCWS][SERVICE][fromJson] new group info,groupInfo=,group=group0,chain=chain0,nodeSize=1
+info|2026-02-05 20:49:47.398696|[RPCWS][SERVICE][fromJson]parser protocol version,protocolVersion=1,groupInfoList size=1,groupBlockNumber size=1
+info|2026-02-05 20:49:47.398696|[RPCWS][SERVICE][updateGroupInfoByEp],endPoint=192.168.220.130:20200,group=group0,chainID=chain0,genesisConfig={"blockTxCountLimit":1000,"consensusLeaderPeriod":1,"consensusType":"pbft","sealerList":[{"nodeID":"46c736b32917cec50a21276670dd3934f9c1a9d6d8a0f05ed24139709619dd6c4850328fd98c30db0f1a7c9ff14b6f3fa53b1ba1363694be52171e73f96d0842","weight":1},{"nodeID":"4d83d9b95c6ba47fb2670818191df90816b4d6c228d3a15c70db39a31aecbc768fe5facff357459bb7eff4290aa93f00ff88241acd48faa117cc6f28925fb53c","weight":1},{"nodeID":"7ffce62d7c8531c055d3470b1901efa3e5524ea2a0de9fbb74c799009a641ec7ffd4c292dba5d1ab6a908341c814caee10c738ec18ec6b0ac0c4a0c55a21489c","weight":1},{"nodeID":"a00d063c0277f08b862a9d3f9f6823c2d0d7cc547fe5221d681f9b9570b6634c25dccb3a22a506a5c441e8f9a0a312b9ad2c9eea356ae09e8be5929d18e819fb","weight":1}],"txGasLimit":3000000000}
+,iniConfig=,nodesNum=1
+info|2026-02-05 20:49:47.398696|[RPCWS][SERVICE][updateGroupInfo],endPoint=192.168.220.130:20200,group=group0,chainID=chain0,nodesNum=1
+info|2026-02-05 20:49:47.398696|[RPCWS][SERVICE][clearGroupInfoByEp],endPoint=192.168.220.130:20200,group=group0
+info|2026-02-05 20:49:47.398696|[RPCWS][SERVICE][printGroupInfo],total count=1
+info|2026-02-05 20:49:47.398696|[RPCWS][SERVICE][printGroupInfo]group list,group=group0,count=1
+info|2026-02-05 20:49:47.398696|[RPCWS][SERVICE][printGroupInfo]node list,group=group0,node=46c736b32917cec50a21276670dd3934f9c1a9d6d8a0f05ed24139709619dd6c4850328fd98c30db0f1a7c9ff14b6f3fa53b1ba1363694be52171e73f96d0842,count=1
+info|2026-02-05 20:49:47.398696|[RPCWS][SERVICE][updateGroupBlockNumber],groupID=group0,_blockNumber=6
+info|2026-02-05 20:49:47.398696|[AMOP][CLIENT][updateTopicsToRemote]send subscribe message to server,endpoint=192.168.220.130:20200,topics={"topics":[]}
+info|2026-02-05 20:49:47.399702|[RPCWS][SERVICE][startHandshake]handshake successfully,endPoint=192.168.220.130:20200,handshake version=1,groupInfoList size=1,groupBlockNumber size=1,handshake string={"groupBlockNumber":[{"group0":6}],"groupInfoList":[{"chainID":"chain0","genesisConfig":"{\"blockTxCountLimit\":1000,\"consensusLeaderPeriod\":1,\"consensusType\":\"pbft\",\"sealerList\":[{\"nodeID\":\"46c736b32917cec50a21276670dd3934f9c1a9d6d8a0f05ed24139709619dd6c4850328fd98c30db0f1a7c9ff14b6f3fa53b1ba1363694be52171e73f96d0842\",\"weight\":1},{\"nodeID\":\"4d83d9b95c6ba47fb2670818191df90816b4d6c228d3a15c70db39a31aecbc768fe5facff357459bb7eff4290aa93f00ff88241acd48faa117cc6f28925fb53c\",\"weight\":1},{\"nodeID\":\"7ffce62d7c8531c055d3470b1901efa3e5524ea2a0de9fbb74c799009a641ec7ffd4c292dba5d1ab6a908341c814caee10c738ec18ec6b0ac0c4a0c55a21489c\",\"weight\":1},{\"nodeID\":\"a00d063c0277f08b862a9d3f9f6823c2d0d7cc547fe5221d681f9b9570b6634c25dccb3a22a506a5c441e8f9a0a312b9ad2c9eea356ae09e8be5929d18e819fb\",\"weight\":1}],\"txGasLimit\":3000000000}\n","groupID":"group0","iniConfig":"","nodeList":[{"featureKeys":["bugfix_revert","bugfix_statestorage_hash","bugfix_evm_create2_delegatecall_staticcall_codecopy","bugfix_event_log_order","bugfix_call_noaddr_return","bugfix_precompiled_codehash","bugfix_dmc_revert","bugfix_keypage_system_entry_hash","bugfix_internal_create_redundant_storage","bugfix_internal_create_permission_denied","bugfix_sharding_call_in_child_executive","bugfix_empty_abi_reset","bugfix_eip55_addr","bugfix_eoa_as_contract","bugfix_eoa_match_failed","bugfix_evm_exception_gas_used","bugfix_dmc_deploy_gas_used","bugfix_staticcall_noaddr_return","bugfix_support_transfer_receive_fallback","bugfix_set_row_with_dirty_flag","feature_dmc2serial","feature_sharding","feature_rpbft","feature_paillier","feature_balance","feature_balance_precompiled","feature_balance_policy1","feature_paillier_add_raw","feature_evm_cancun"],"iniConfig":"{\"binaryInfo\":{\"buildTime\":\"20240827 04:30:34\",\"gitCommitHash\":\"3fea676716990b2ed453b4f079915daafff451f9\",\"platform\":\"Linux/g++\",\"version\":\"3.11.0\"},\"chainID\":\"chain0\",\"gatewayServiceName\":\"\",\"groupID\":\"group0\",\"isAuthCheck\":false,\"isSerialExecute\":true,\"isWasm\":false,\"nodeID\":\"46c736b32917cec50a21276670dd3934f9c1a9d6d8a0f05ed24139709619dd6c4850328fd98c30db0f1a7c9ff14b6f3fa53b1ba1363694be52171e73f96d0842\",\"nodeName\":\"46c736b32917cec50a21276670dd3934f9c1a9d6d8a0f05ed24139709619dd6c4850328fd98c30db0f1a7c9ff14b6f3fa53b1ba1363694be52171e73f96d0842\",\"rpcServiceName\":\"\",\"smCryptoType\":false}\n","microService":false,"name":"46c736b32917cec50a21276670dd3934f9c1a9d6d8a0f05ed24139709619dd6c4850328fd98c30db0f1a7c9ff14b6f3fa53b1ba1363694be52171e73f96d0842","nodeID":"46c736b32917cec50a21276670dd3934f9c1a9d6d8a0f05ed24139709619dd6c4850328fd98c30db0f1a7c9ff14b6f3fa53b1ba1363694be52171e73f96d0842","protocol":{"compatibilityVersion":51052544,"maxSupportedVersion":2,"minSupportedVersion":0},"serviceInfo":[{"serviceName":"LedgerServiceObj","type":2},{"serviceName":"SchedulerServiceObj","type":3},{"serviceName":"FrontServiceObj","type":4},{"serviceName":"","type":6},{"serviceName":"","type":7},{"serviceName":"TxPoolServiceObj","type":8}],"supportConfigs":["tx_gas_limit","tx_gas_price","tx_count_limit","consensus_leader_period","auth_check_status","compatibility_version","feature_rpbft","feature_rpbft_epoch_block_num","feature_rpbft_epoch_sealer_num","feature_balance_precompiled","web3_chain_id"],"type":0}]}],"protocolVersion":1}
+info|2026-02-05 20:49:47.502248|[RPCWS][SERVICE][waitForConnectionEstablish]wait for websocket connection handshake success,suc count=1
+info|2026-02-05 20:49:47.502248|[RPC][IMPL][start]start rpc
+info|2026-02-05 20:49:47.502248|[SDK][WS][SERVICE][start]websocket service is running
+info|2026-02-05 20:49:47.615372|[RPCWS][SERVICE][waitForConnectionEstablish]wait for websocket connection handshake success,suc count=1
+info|2026-02-05 20:49:47.615372|[AMOP][CLIENT][start]start amop
+info|2026-02-05 20:49:47.615372|[SDK][WS][SERVICE][start]websocket service is running
+info|2026-02-05 20:49:47.725203|[RPCWS][SERVICE][waitForConnectionEstablish]wait for websocket connection handshake success,suc count=1
+info|2026-02-05 20:49:47.725203|[EVENT][SUB][start]start event sub successfully,sendMsgTimeout=-1,reconnectPeriod=20000
+info|2026-02-05 20:49:47.725203|[SDK][WS][SERVICE][start]websocket service is running
+info|2026-02-05 20:49:47.837065|[RPCWS][SERVICE][waitForConnectionEstablish]wait for websocket connection handshake success,suc count=1
+info|2026-02-05 20:49:47.837065|[bcos_sdk_start],sdk=000001FADEF53FE0
+info|2026-02-05 20:49:47.837065|[findClass]add class to cache,fullClassName=org/fisco/bcos/sdk/jni/common/Response
+info|2026-02-05 20:49:47.837065|[RPC][IMPL][getGroupInfo][get group info from cache],hitCache=true,response={"id":1,"jsonrpc":"2.0","result":{"chainID":"chain0","genesisConfig":"{\"blockTxCountLimit\":1000,\"consensusLeaderPeriod\":1,\"consensusType\":\"pbft\",\"sealerList\":[{\"nodeID\":\"46c736b32917cec50a21276670dd3934f9c1a9d6d8a0f05ed24139709619dd6c4850328fd98c30db0f1a7c9ff14b6f3fa53b1ba1363694be52171e73f96d0842\",\"weight\":1},{\"nodeID\":\"4d83d9b95c6ba47fb2670818191df90816b4d6c228d3a15c70db39a31aecbc768fe5facff357459bb7eff4290aa93f00ff88241acd48faa117cc6f28925fb53c\",\"weight\":1},{\"nodeID\":\"7ffce62d7c8531c055d3470b1901efa3e5524ea2a0de9fbb74c799009a641ec7ffd4c292dba5d1ab6a908341c814caee10c738ec18ec6b0ac0c4a0c55a21489c\",\"weight\":1},{\"nodeID\":\"a00d063c0277f08b862a9d3f9f6823c2d0d7cc547fe5221d681f9b9570b6634c25dccb3a22a506a5c441e8f9a0a312b9ad2c9eea356ae09e8be5929d18e819fb\",\"weight\":1}],\"txGasLimit\":3000000000}\n","groupID":"group0","iniConfig":"","nodeList":[{"iniConfig":"{\"binaryInfo\":{\"buildTime\":\"20240827 04:30:34\",\"gitCommitHash\":\"3fea676716990b2ed453b4f079915daafff451f9\",\"platform\":\"Linux/g++\",\"version\":\"3.11.0\"},\"chainID\":\"chain0\",\"gatewayServiceName\":\"\",\"groupID\":\"group0\",\"isAuthCheck\":false,\"isSerialExecute\":true,\"isWasm\":false,\"nodeID\":\"46c736b32917cec50a21276670dd3934f9c1a9d6d8a0f05ed24139709619dd6c4850328fd98c30db0f1a7c9ff14b6f3fa53b1ba1363694be52171e73f96d0842\",\"nodeName\":\"46c736b32917cec50a21276670dd3934f9c1a9d6d8a0f05ed24139709619dd6c4850328fd98c30db0f1a7c9ff14b6f3fa53b1ba1363694be52171e73f96d0842\",\"rpcServiceName\":\"\",\"smCryptoType\":false}\n","name":"46c736b32917cec50a21276670dd3934f9c1a9d6d8a0f05ed24139709619dd6c4850328fd98c30db0f1a7c9ff14b6f3fa53b1ba1363694be52171e73f96d0842","protocol":{"compatibilityVersion":51052544,"maxSupportedVersion":2,"minSupportedVersion":0},"serviceInfo":[{"serviceName":"LedgerServiceObj","type":2},{"serviceName":"SchedulerServiceObj","type":3},{"serviceName":"FrontServiceObj","type":4},{"serviceName":"","type":6},{"serviceName":"","type":7},{"serviceName":"TxPoolServiceObj","type":8}],"type":0}],"smCryptoType":false,"wasm":false}}
+info|2026-02-05 20:50:07.738995|[EVENT][SUB][doLoop]event sub tasks report,working event sub count=0,suspend event sub count=0
+info|2026-02-05 20:50:20.504338|[RPC][BLOCK][NUMBER][fromJson],group=group0,node=46c736b32917cec50a21276670dd3934f9c1a9d6d8a0f05ed24139709619dd6c4850328fd98c30db0f1a7c9ff14b6f3fa53b1ba1363694be52171e73f96d0842,blockNumber=7
+info|2026-02-05 20:50:20.504338|[RPCWS][SERVICE][onRecvBlockNotifier]receive block number notifier,group=group0,node=46c736b32917cec50a21276670dd3934f9c1a9d6d8a0f05ed24139709619dd6c4850328fd98c30db0f1a7c9ff14b6f3fa53b1ba1363694be52171e73f96d0842,blockNumber=7
+info|2026-02-05 20:50:20.504338|[RPCWS][SERVICE][updateGroupBlockNumber],groupID=group0,_blockNumber=7
+info|2026-02-05 20:50:20.504338|[RPCWS][SERVICE][onRecvBlockNotifier]block notifier callback,group=group0,node=46c736b32917cec50a21276670dd3934f9c1a9d6d8a0f05ed24139709619dd6c4850328fd98c30db0f1a7c9ff14b6f3fa53b1ba1363694be52171e73f96d0842,blockNumber=7
+info|2026-02-05 20:50:20.504338|[WS]receive block notify,endpoint=192.168.220.130:20200,blk={
+	"blockNumber" : 7,
+	"group" : "group0",
+	"nodeName" : "46c736b32917cec50a21276670dd3934f9c1a9d6d8a0f05ed24139709619dd6c4850328fd98c30db0f1a7c9ff14b6f3fa53b1ba1363694be52171e73f96d0842"
+}
+info|2026-02-05 20:50:27.413016|[SDK][WS][STAT]connected nodes,count=1
+info|2026-02-05 20:50:27.740810|[EVENT][SUB][doLoop]event sub tasks report,working event sub count=0,suspend event sub count=0
+info|2026-02-05 20:50:47.424744|[SDK][WS][STAT]connected nodes,count=1
+info|2026-02-05 20:50:47.756563|[EVENT][SUB][doLoop]event sub tasks report,working event sub count=0,suspend event sub count=0
+info|2026-02-05 20:51:07.429663|[SDK][WS][STAT]connected nodes,count=1
+info|2026-02-05 20:51:07.779707|[EVENT][SUB][doLoop]event sub tasks report,working event sub count=0,suspend event sub count=0
+info|2026-02-05 20:51:27.432216|[SDK][WS][STAT]connected nodes,count=1
+info|2026-02-05 20:51:27.672726|[RPC][BLOCK][NUMBER][fromJson],group=group0,node=46c736b32917cec50a21276670dd3934f9c1a9d6d8a0f05ed24139709619dd6c4850328fd98c30db0f1a7c9ff14b6f3fa53b1ba1363694be52171e73f96d0842,blockNumber=8
+info|2026-02-05 20:51:27.672726|[RPCWS][SERVICE][onRecvBlockNotifier]receive block number notifier,group=group0,node=46c736b32917cec50a21276670dd3934f9c1a9d6d8a0f05ed24139709619dd6c4850328fd98c30db0f1a7c9ff14b6f3fa53b1ba1363694be52171e73f96d0842,blockNumber=8
+info|2026-02-05 20:51:27.672726|[RPCWS][SERVICE][updateGroupBlockNumber],groupID=group0,_blockNumber=8
+info|2026-02-05 20:51:27.672726|[RPCWS][SERVICE][onRecvBlockNotifier]block notifier callback,group=group0,node=46c736b32917cec50a21276670dd3934f9c1a9d6d8a0f05ed24139709619dd6c4850328fd98c30db0f1a7c9ff14b6f3fa53b1ba1363694be52171e73f96d0842,blockNumber=8
+info|2026-02-05 20:51:27.672726|[WS]receive block notify,endpoint=192.168.220.130:20200,blk={
+	"blockNumber" : 8,
+	"group" : "group0",
+	"nodeName" : "46c736b32917cec50a21276670dd3934f9c1a9d6d8a0f05ed24139709619dd6c4850328fd98c30db0f1a7c9ff14b6f3fa53b1ba1363694be52171e73f96d0842"
+}
+info|2026-02-05 20:51:27.794780|[EVENT][SUB][doLoop]event sub tasks report,working event sub count=0,suspend event sub count=0
+info|2026-02-05 20:51:47.446820|[SDK][WS][STAT]connected nodes,count=1
+info|2026-02-05 20:51:47.810082|[EVENT][SUB][doLoop]event sub tasks report,working event sub count=0,suspend event sub count=0
+info|2026-02-05 20:52:07.448484|[SDK][WS][STAT]connected nodes,count=1
+info|2026-02-05 20:52:07.811839|[EVENT][SUB][doLoop]event sub tasks report,working event sub count=0,suspend event sub count=0
+info|2026-02-05 20:52:27.463420|[SDK][WS][STAT]connected nodes,count=1
+info|2026-02-05 20:52:27.826959|[EVENT][SUB][doLoop]event sub tasks report,working event sub count=0,suspend event sub count=0
+info|2026-02-05 20:52:47.476240|[SDK][WS][STAT]connected nodes,count=1
+info|2026-02-05 20:52:47.836180|[EVENT][SUB][doLoop]event sub tasks report,working event sub count=0,suspend event sub count=0
+info|2026-02-05 20:53:07.478235|[SDK][WS][STAT]connected nodes,count=1
+info|2026-02-05 20:53:07.843813|[EVENT][SUB][doLoop]event sub tasks report,working event sub count=0,suspend event sub count=0
+info|2026-02-05 20:53:27.489445|[SDK][WS][STAT]connected nodes,count=1
+info|2026-02-05 20:53:27.851276|[EVENT][SUB][doLoop]event sub tasks report,working event sub count=0,suspend event sub count=0
+info|2026-02-05 20:53:47.490397|[SDK][WS][STAT]connected nodes,count=1
+info|2026-02-05 20:53:47.863498|[EVENT][SUB][doLoop]event sub tasks report,working event sub count=0,suspend event sub count=0
+info|2026-02-05 20:54:07.497104|[SDK][WS][STAT]connected nodes,count=1
+info|2026-02-05 20:54:07.874915|[EVENT][SUB][doLoop]event sub tasks report,working event sub count=0,suspend event sub count=0
+info|2026-02-05 20:54:27.502087|[SDK][WS][STAT]connected nodes,count=1
+info|2026-02-05 20:54:27.877942|[EVENT][SUB][doLoop]event sub tasks report,working event sub count=0,suspend event sub count=0
+info|2026-02-05 20:54:47.515890|[SDK][WS][STAT]connected nodes,count=1
+info|2026-02-05 20:54:47.882742|[EVENT][SUB][doLoop]event sub tasks report,working event sub count=0,suspend event sub count=0
+info|2026-02-05 20:55:07.519446|[SDK][WS][STAT]connected nodes,count=1
+info|2026-02-05 20:55:07.884490|[EVENT][SUB][doLoop]event sub tasks report,working event sub count=0,suspend event sub count=0
+info|2026-02-05 20:55:27.528629|[SDK][WS][STAT]connected nodes,count=1
+info|2026-02-05 20:55:27.892087|[EVENT][SUB][doLoop]event sub tasks report,working event sub count=0,suspend event sub count=0
+info|2026-02-05 20:55:47.539621|[SDK][WS][STAT]connected nodes,count=1
+info|2026-02-05 20:55:47.899747|[EVENT][SUB][doLoop]event sub tasks report,working event sub count=0,suspend event sub count=0
+info|2026-02-05 20:56:07.554576|[SDK][WS][STAT]connected nodes,count=1
+info|2026-02-05 20:56:07.901481|[EVENT][SUB][doLoop]event sub tasks report,working event sub count=0,suspend event sub count=0
+info|2026-02-05 20:56:27.559699|[SDK][WS][STAT]connected nodes,count=1
+info|2026-02-05 20:56:27.907536|[EVENT][SUB][doLoop]event sub tasks report,working event sub count=0,suspend event sub count=0
+info|2026-02-05 20:56:47.565097|[SDK][WS][STAT]connected nodes,count=1
+info|2026-02-05 20:56:47.911711|[EVENT][SUB][doLoop]event sub tasks report,working event sub count=0,suspend event sub count=0
+info|2026-02-05 20:57:07.573194|[SDK][WS][STAT]connected nodes,count=1
+info|2026-02-05 20:57:07.924844|[EVENT][SUB][doLoop]event sub tasks report,working event sub count=0,suspend event sub count=0
