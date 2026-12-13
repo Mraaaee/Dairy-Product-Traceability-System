@@ -359,3 +359,6 @@ mvn test 可用于验证构建链路，但不能作为功能覆盖依据。
 项目定位：这是毕设原型，不应视为已完成审计的生产级溯源平台。
 14. 许可证
 本项目使用 MIT License，Copyright (c) 2026 Mraaaee。
+15.前端页面
+<img width="1092" height="627" alt="image" src="https://github.com/user-attachments/assets/2914a3f4-afa6-4369-bf81-b3d78ba14c7a" />
+
